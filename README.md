@@ -4,7 +4,7 @@ A responsive movie search application built with **HTML, CSS, and JavaScript** t
 
 ## 🌐 Live Demo
 
-👉 [View Live Demo](YOUR_LIVE_DEMO_LINK_HERE)
+👉 [View Live Demo](https://movie-search-app-flax-sigma.vercel.app/)
 
 ## 📸 Preview
 

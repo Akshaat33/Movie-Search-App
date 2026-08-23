@@ -242,6 +242,11 @@ document.querySelector(".favicon").addEventListener("click", function () {
 document.querySelector(".recentmoviecard").addEventListener("click",function(e){
     let card = e.target.closest(".cardrecent");
     if(!card) return;
+    if(e.target.closest(".crossrecentcard")){
+        card.remove();
+        likedMovies = likedMovies.filter(movie => movie !== card.dataset.movie);
+        return;
+    }
     let movie = card.dataset.movie;
     moviesearch.value = movie;
     document.querySelector(".searchbutton").click();

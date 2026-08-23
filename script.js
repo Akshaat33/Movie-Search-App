@@ -243,8 +243,12 @@ document.querySelector(".recentmoviecard").addEventListener("click",function(e){
     let card = e.target.closest(".cardrecent");
     if(!card) return;
     if(e.target.closest(".crossrecentcard")){
+        let movie = card.dataset.movie;
         card.remove();
-        likedMovies = likedMovies.filter(movie => movie !== card.dataset.movie);
+        likedMovies = likedMovies.filter(item => item !== movie);
+        if(document.querySelector("#searchedmoviename").textContent === movie){
+            document.querySelector(".favicon").classList.remove("faviconon");
+        }
         return;
     }
     let movie = card.dataset.movie;

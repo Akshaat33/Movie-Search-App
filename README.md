@@ -8,7 +8,8 @@ A responsive movie search application built with **HTML, CSS, and JavaScript** t
 
 ## 📸 Preview
 
-![Movie Search App Preview](./preview.png)
+![Movie Search App Preview slide-1](screenshots/Movie-Review-App--ss1.png)
+![Movie Search App Preview slide-2](screenshots/Movie-Review-App--ss2.png)
 
 ## ✨ Features
 
